@@ -1,0 +1,11 @@
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\obj\Debug\ComplexCalculator.csproj.AssemblyReference.cache
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\obj\Debug\ComplexCalculator.Form1.resources
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\obj\Debug\ComplexCalculator.Properties.Resources.resources
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\obj\Debug\ComplexCalculator.csproj.GenerateResource.cache
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\obj\Debug\ComplexCalculator.csproj.CoreCompileInputs.cache
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\bin\Debug\ComplexCalculator.exe.config
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\bin\Debug\ComplexCalculator.exe
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\bin\Debug\ComplexCalculator.pdb
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\obj\Debug\ComplexCalculator.exe
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\obj\Debug\ComplexCalculator.pdb
+C:\Users\user1\source\repos\ComplexCalculator\ComplexCalculator\obj\Debug\ComplexCalculator.exe.config
